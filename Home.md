@@ -1,4 +1,4 @@
-  # USGS-BISON-Map Biomapr
+###  USGS-BISON-Map Biomapr
 Javascript API to generate a variety of mapping products for USGS BISON data sources.
 # BISON
 Biodiversity Information Serving Our Nation [BISON](http://bison.usgs.ornl.gov/) is committed to providing free and open access to species occurrence data. Data currently available through BISON are provided through the Global Biodiversity Information Facility (GBIF).
