@@ -1,6 +1,6 @@
 # Welcome to the USGS-BISON-Biomapr wiki!
 ## Installing
-^<!DOCTYPE html>
+~<!DOCTYPE html>
 <meta charset="utf-8">
 <title>Testing</title>
 
@@ -17,7 +17,6 @@ biomapr.fill_state_species_select("select","01");
 biomapr.blockmap("map","bison_datasource_id","01","Agelaius phoeniceus");
 biomapr.blockmap("map2","bison_datasource_id","CT");
 </script>
-</body>
-^
+</body>~
 ## API Reference
 
