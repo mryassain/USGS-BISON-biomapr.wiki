@@ -8,10 +8,10 @@ Welcome to the USGS-BISON-Biomapr wiki!
 <select id="select"></select>
 <div id="map" style="width:600px;height:600px;margin:0 auto;"></div>
 <div id="map2" style="width:600px;height:600px;margin:0 auto;"></div>
-<script src="d3.min.js"></script>
-<script src="queue.min.js"></script>
-<script src="topojson.js"></script>
-<script src="biomapr.js"></script>
+<script src="http://ec2-50-17-240-81.compute-1.amazonaws.com/d3.min.js"></script>
+<script src="http://ec2-50-17-240-81.compute-1.amazonaws.com/queue.min.js"></script>
+<script src="http://ec2-50-17-240-81.compute-1.amazonaws.com/topojson.js"></script>
+<script src="http://ec2-50-17-240-81.compute-1.amazonaws.com/biomapr.js"></script>
 <script>
 biomapr.fill_state_species_select("select","01");
 biomapr.blockmap("map","bison_datasource_id","01","Agelaius phoeniceus");
