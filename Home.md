@@ -1,6 +1,9 @@
 Welcome to the USGS-BISON-Biomapr wiki!
 
-`<!DOCTYPE html>
+
+
+
+<!DOCTYPE html>
 <meta charset="utf-8">
 <title>Testing</title>
 
@@ -17,5 +20,9 @@ biomapr.fill_state_species_select("select","01");
 biomapr.blockmap("map","bison_datasource_id","01","Agelaius phoeniceus");
 biomapr.blockmap("map2","bison_datasource_id","CT");
 </script>
-</body>`
+</body>
+
+
+
+
 [[http://ec2-50-17-240-81.compute-1.amazonaws.com/visualization_v27.html]]
